@@ -1,0 +1,725 @@
+{
+    "DctSysId": 2045918,
+    "RecurringEvents": [
+        {
+            "EventSysId": 24786893,
+            "NewEventStartdate": "2026-02-26",
+            "NewEventEnddate": "2026-02-26"
+        },
+        {
+            "EventSysId": 24786894,
+            "NewEventStartdate": "2026-03-30",
+            "NewEventEnddate": "2026-03-30"
+        },
+        {
+            "EventSysId": 24786895,
+            "NewEventStartdate": "2026-03-02",
+            "NewEventEnddate": "2026-03-02"
+        },
+        {
+            "EventSysId": 24786896,
+            "NewEventStartdate": "2026-02-25",
+            "NewEventEnddate": "2026-02-25"
+        },
+        {
+            "EventSysId": 24786897,
+            "NewEventStartdate": "2026-02-25",
+            "NewEventEnddate": "2026-02-25"
+        },
+        {
+            "EventSysId": 24786898,
+            "NewEventStartdate": "2026-02-25",
+            "NewEventEnddate": "2026-02-25"
+        },
+        {
+            "EventSysId": 24786899,
+            "NewEventStartdate": "2026-02-25",
+            "NewEventEnddate": "2026-02-25"
+        },
+        {
+            "EventSysId": 24786900,
+            "NewEventStartdate": "2026-02-24",
+            "NewEventEnddate": "2026-02-24"
+        },
+        {
+            "EventSysId": 24786901,
+            "NewEventStartdate": "2026-02-20",
+            "NewEventEnddate": "2026-02-20"
+        },
+        {
+            "EventSysId": 24786902,
+            "NewEventStartdate": "2026-02-20",
+            "NewEventEnddate": "2026-02-20"
+        },
+        {
+            "EventSysId": 24786903,
+            "NewEventStartdate": "2026-02-20",
+            "NewEventEnddate": "2026-02-20"
+        },
+        {
+            "EventSysId": 24786904,
+            "NewEventStartdate": "2026-02-20",
+            "NewEventEnddate": "2026-02-20"
+        },
+        {
+            "EventSysId": 24786905,
+            "NewEventStartdate": "2026-02-19",
+            "NewEventEnddate": "2026-02-19"
+        },
+        {
+            "EventSysId": 24786906,
+            "NewEventStartdate": "2026-02-19",
+            "NewEventEnddate": "2026-02-19"
+        },
+        {
+            "EventSysId": 24786907,
+            "NewEventStartdate": "2026-02-19",
+            "NewEventEnddate": "2026-02-19"
+        },
+        {
+            "EventSysId": 24786908,
+            "NewEventStartdate": "2026-02-19",
+            "NewEventEnddate": "2026-02-19"
+        },
+        {
+            "EventSysId": 24786909,
+            "NewEventStartdate": "2026-02-13",
+            "NewEventEnddate": "2026-02-13"
+        },
+        {
+            "EventSysId": 24786910,
+            "NewEventStartdate": "2026-02-13",
+            "NewEventEnddate": "2026-02-13"
+        },
+        {
+            "EventSysId": 24786911,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786912,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786913,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786914,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786915,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786916,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786917,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786918,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786919,
+            "NewEventStartdate": "2026-02-10",
+            "NewEventEnddate": "2026-02-10"
+        },
+        {
+            "EventSysId": 24786920,
+            "NewEventStartdate": "2026-02-06",
+            "NewEventEnddate": "2026-02-06"
+        },
+        {
+            "EventSysId": 24786921,
+            "NewEventStartdate": "2026-02-06",
+            "NewEventEnddate": "2026-02-06"
+        },
+        {
+            "EventSysId": 24786922,
+            "NewEventStartdate": "2026-02-06",
+            "NewEventEnddate": "2026-02-06"
+        },
+        {
+            "EventSysId": 24786923,
+            "NewEventStartdate": "2026-02-06",
+            "NewEventEnddate": "2026-02-06"
+        },
+        {
+            "EventSysId": 24786924,
+            "NewEventStartdate": "2026-02-06",
+            "NewEventEnddate": "2026-02-06"
+        },
+        {
+            "EventSysId": 24786925,
+            "NewEventStartdate": "2026-02-06",
+            "NewEventEnddate": "2026-02-06"
+        },
+        {
+            "EventSysId": 24786926,
+            "NewEventStartdate": "2026-02-04",
+            "NewEventEnddate": "2026-02-04"
+        },
+        {
+            "EventSysId": 24786927,
+            "NewEventStartdate": "2026-01-30",
+            "NewEventEnddate": "2026-01-30"
+        },
+        {
+            "EventSysId": 24786928,
+            "NewEventStartdate": "2026-01-30",
+            "NewEventEnddate": "2026-01-30"
+        },
+        {
+            "EventSysId": 24786929,
+            "NewEventStartdate": "2026-01-30",
+            "NewEventEnddate": "2026-01-30"
+        },
+        {
+            "EventSysId": 24786930,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786931,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786932,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786933,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786934,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786935,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786936,
+            "NewEventStartdate": "2026-01-22",
+            "NewEventEnddate": "2026-01-22"
+        },
+        {
+            "EventSysId": 24786937,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24786938,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24786939,
+            "NewEventStartdate": "2026-01-07",
+            "NewEventEnddate": "2026-01-07"
+        },
+        {
+            "EventSysId": 24786940,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786941,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786942,
+            "NewEventStartdate": "2025-12-18",
+            "NewEventEnddate": "2025-12-18"
+        },
+        {
+            "EventSysId": 24786943,
+            "NewEventStartdate": "2025-11-26",
+            "NewEventEnddate": "2025-11-26"
+        },
+        {
+            "EventSysId": 24786944,
+            "NewEventStartdate": "2025-05-23",
+            "NewEventEnddate": "2025-05-23"
+        },
+        {
+            "EventSysId": 24786945,
+            "NewEventStartdate": "2026-02-17",
+            "NewEventEnddate": "2026-02-17"
+        },
+        {
+            "EventSysId": 24786946,
+            "NewEventStartdate": "2026-01-22",
+            "NewEventEnddate": "2026-01-22"
+        },
+        {
+            "EventSysId": 24786947,
+            "NewEventStartdate": "2026-01-20",
+            "NewEventEnddate": "2026-01-20"
+        },
+        {
+            "EventSysId": 24786948,
+            "NewEventStartdate": "2026-01-20",
+            "NewEventEnddate": "2026-01-20"
+        },
+        {
+            "EventSysId": 24786949,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24786950,
+            "NewEventStartdate": "2026-01-12",
+            "NewEventEnddate": "2026-01-12"
+        },
+        {
+            "EventSysId": 24786951,
+            "NewEventStartdate": "2026-01-02",
+            "NewEventEnddate": "2026-01-02"
+        },
+        {
+            "EventSysId": 24786952,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786953,
+            "NewEventStartdate": "2026-01-20",
+            "NewEventEnddate": "2026-01-20"
+        },
+        {
+            "EventSysId": 24786954,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24786955,
+            "NewEventStartdate": "2026-01-15",
+            "NewEventEnddate": "2026-01-15"
+        },
+        {
+            "EventSysId": 24786956,
+            "NewEventStartdate": "2026-01-15",
+            "NewEventEnddate": "2026-01-15"
+        },
+        {
+            "EventSysId": 24786957,
+            "NewEventStartdate": "2026-01-09",
+            "NewEventEnddate": "2026-01-09"
+        },
+        {
+            "EventSysId": 24786958,
+            "NewEventStartdate": "2026-01-02",
+            "NewEventEnddate": "2026-01-02"
+        },
+        {
+            "EventSysId": 24786959,
+            "NewEventStartdate": "2025-12-31",
+            "NewEventEnddate": "2025-12-31"
+        },
+        {
+            "EventSysId": 24786960,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786961,
+            "NewEventStartdate": "2026-01-30",
+            "NewEventEnddate": "2026-01-30"
+        },
+        {
+            "EventSysId": 24786962,
+            "NewEventStartdate": "2026-01-30",
+            "NewEventEnddate": "2026-01-30"
+        },
+        {
+            "EventSysId": 24786963,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786964,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786965,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786966,
+            "NewEventStartdate": "2026-01-22",
+            "NewEventEnddate": "2026-01-22"
+        },
+        {
+            "EventSysId": 24786967,
+            "NewEventStartdate": "2026-01-22",
+            "NewEventEnddate": "2026-01-22"
+        },
+        {
+            "EventSysId": 24786968,
+            "NewEventStartdate": "2026-01-22",
+            "NewEventEnddate": "2026-01-22"
+        },
+        {
+            "EventSysId": 24786969,
+            "NewEventStartdate": "2026-01-22",
+            "NewEventEnddate": "2026-01-22"
+        },
+        {
+            "EventSysId": 24786970,
+            "NewEventStartdate": "2026-01-12",
+            "NewEventEnddate": "2026-01-12"
+        },
+        {
+            "EventSysId": 24786971,
+            "NewEventStartdate": "2026-01-12",
+            "NewEventEnddate": "2026-01-12"
+        },
+        {
+            "EventSysId": 24786972,
+            "NewEventStartdate": "2026-01-22",
+            "NewEventEnddate": "2026-01-22"
+        },
+        {
+            "EventSysId": 24786973,
+            "NewEventStartdate": "2026-01-20",
+            "NewEventEnddate": "2026-01-20"
+        },
+        {
+            "EventSysId": 24786974,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24786975,
+            "NewEventStartdate": "2026-01-12",
+            "NewEventEnddate": "2026-01-12"
+        },
+        {
+            "EventSysId": 24786976,
+            "NewEventStartdate": "2026-01-02",
+            "NewEventEnddate": "2026-01-02"
+        },
+        {
+            "EventSysId": 24786977,
+            "NewEventStartdate": "2026-02-11",
+            "NewEventEnddate": "2026-02-11"
+        },
+        {
+            "EventSysId": 24786978,
+            "NewEventStartdate": "2026-02-06",
+            "NewEventEnddate": "2026-02-06"
+        },
+        {
+            "EventSysId": 24786979,
+            "NewEventStartdate": "2026-02-04",
+            "NewEventEnddate": "2026-02-04"
+        },
+        {
+            "EventSysId": 24786980,
+            "NewEventStartdate": "2026-01-30",
+            "NewEventEnddate": "2026-01-30"
+        },
+        {
+            "EventSysId": 24786981,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786982,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24786983,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24786984,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24786985,
+            "NewEventStartdate": "2026-01-15",
+            "NewEventEnddate": "2026-01-15"
+        },
+        {
+            "EventSysId": 24786986,
+            "NewEventStartdate": "2026-01-12",
+            "NewEventEnddate": "2026-01-12"
+        },
+        {
+            "EventSysId": 24786987,
+            "NewEventStartdate": "2026-01-12",
+            "NewEventEnddate": "2026-01-12"
+        },
+        {
+            "EventSysId": 24786988,
+            "NewEventStartdate": "2026-01-12",
+            "NewEventEnddate": "2026-01-12"
+        },
+        {
+            "EventSysId": 24786989,
+            "NewEventStartdate": "2026-01-07",
+            "NewEventEnddate": "2026-01-07"
+        },
+        {
+            "EventSysId": 24786990,
+            "NewEventStartdate": "2026-01-07",
+            "NewEventEnddate": "2026-01-07"
+        },
+        {
+            "EventSysId": 24786991,
+            "NewEventStartdate": "2026-01-07",
+            "NewEventEnddate": "2026-01-07"
+        },
+        {
+            "EventSysId": 24786992,
+            "NewEventStartdate": "2026-01-07",
+            "NewEventEnddate": "2026-01-07"
+        },
+        {
+            "EventSysId": 24786993,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786994,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786995,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786996,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786997,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786998,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24786999,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24787000,
+            "NewEventStartdate": "2025-12-23",
+            "NewEventEnddate": "2025-12-23"
+        },
+        {
+            "EventSysId": 24787001,
+            "NewEventStartdate": "2025-12-23",
+            "NewEventEnddate": "2025-12-23"
+        },
+        {
+            "EventSysId": 24787002,
+            "NewEventStartdate": "2025-12-23",
+            "NewEventEnddate": "2025-12-23"
+        },
+        {
+            "EventSysId": 24787003,
+            "NewEventStartdate": "2025-12-18",
+            "NewEventEnddate": "2025-12-18"
+        },
+        {
+            "EventSysId": 24787004,
+            "NewEventStartdate": "2025-12-18",
+            "NewEventEnddate": "2025-12-18"
+        },
+        {
+            "EventSysId": 24787005,
+            "NewEventStartdate": "2025-12-18",
+            "NewEventEnddate": "2025-12-18"
+        },
+        {
+            "EventSysId": 24787006,
+            "NewEventStartdate": "2025-12-08",
+            "NewEventEnddate": "2025-12-08"
+        },
+        {
+            "EventSysId": 24787007,
+            "NewEventStartdate": "2025-12-08",
+            "NewEventEnddate": "2025-12-08"
+        },
+        {
+            "EventSysId": 24787008,
+            "NewEventStartdate": "2025-12-08",
+            "NewEventEnddate": "2025-12-08"
+        },
+        {
+            "EventSysId": 24787009,
+            "NewEventStartdate": "2025-11-21",
+            "NewEventEnddate": "2025-11-21"
+        },
+        {
+            "EventSysId": 24787010,
+            "NewEventStartdate": "2026-01-07",
+            "NewEventEnddate": "2026-01-07"
+        },
+        {
+            "EventSysId": 24787011,
+            "NewEventStartdate": "2026-01-05",
+            "NewEventEnddate": "2026-01-05"
+        },
+        {
+            "EventSysId": 24787036,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24787035,
+            "NewEventStartdate": "2026-01-07",
+            "NewEventEnddate": "2026-01-07"
+        },
+        {
+            "EventSysId": 24787034,
+            "NewEventStartdate": "2026-01-16",
+            "NewEventEnddate": "2026-01-16"
+        },
+        {
+            "EventSysId": 24787033,
+            "NewEventStartdate": "2026-01-26",
+            "NewEventEnddate": "2026-01-26"
+        },
+        {
+            "EventSysId": 24787032,
+            "NewEventStartdate": "2025-12-12",
+            "NewEventEnddate": "2025-12-12"
+        },
+        {
+            "EventSysId": 24787031,
+            "NewEventStartdate": "2025-12-12",
+            "NewEventEnddate": "2025-12-12"
+        },
+        {
+            "EventSysId": 24787030,
+            "NewEventStartdate": "2025-12-17",
+            "NewEventEnddate": "2025-12-17"
+        },
+        {
+            "EventSysId": 24787029,
+            "NewEventStartdate": "2025-12-23",
+            "NewEventEnddate": "2025-12-23"
+        },
+        {
+            "EventSysId": 24787028,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24787027,
+            "NewEventStartdate": "2025-12-30",
+            "NewEventEnddate": "2025-12-30"
+        },
+        {
+            "EventSysId": 24787026,
+            "NewEventStartdate": "2025-12-31",
+            "NewEventEnddate": "2025-12-31"
+        },
+        {
+            "EventSysId": 24787025,
+            "NewEventStartdate": "2026-01-02",
+            "NewEventEnddate": "2026-01-02"
+        },
+        {
+            "EventSysId": 24787024,
+            "NewEventStartdate": "2026-01-02",
+            "NewEventEnddate": "2026-01-02"
+        },
+        {
+            "EventSysId": 24787023,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24787022,
+            "NewEventStartdate": "2025-05-23",
+            "NewEventEnddate": "2025-05-23"
+        },
+        {
+            "EventSysId": 24787021,
+            "NewEventStartdate": "2025-10-17",
+            "NewEventEnddate": "2025-10-17"
+        },
+        {
+            "EventSysId": 24787020,
+            "NewEventStartdate": "2025-10-17",
+            "NewEventEnddate": "2025-10-17"
+        },
+        {
+            "EventSysId": 24787019,
+            "NewEventStartdate": "2025-10-28",
+            "NewEventEnddate": "2025-10-28"
+        },
+        {
+            "EventSysId": 24787018,
+            "NewEventStartdate": "2025-10-31",
+            "NewEventEnddate": "2025-10-31"
+        },
+        {
+            "EventSysId": 24787017,
+            "NewEventStartdate": "2025-11-05",
+            "NewEventEnddate": "2025-11-05"
+        },
+        {
+            "EventSysId": 24787016,
+            "NewEventStartdate": "2025-11-07",
+            "NewEventEnddate": "2025-11-07"
+        },
+        {
+            "EventSysId": 24787015,
+            "NewEventStartdate": "2026-01-27",
+            "NewEventEnddate": "2026-01-27"
+        },
+        {
+            "EventSysId": 24787014,
+            "NewEventStartdate": "2025-12-18",
+            "NewEventEnddate": "2025-12-18"
+        },
+        {
+            "EventSysId": 24787013,
+            "NewEventStartdate": "2025-12-26",
+            "NewEventEnddate": "2025-12-26"
+        },
+        {
+            "EventSysId": 24787012,
+            "NewEventStartdate": "2026-01-02",
+            "NewEventEnddate": "2026-01-02"
+        }
+    ]
+}
